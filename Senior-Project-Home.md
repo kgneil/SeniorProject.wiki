@@ -5,11 +5,11 @@
 5. [What Design Principles Underlie Your Senior Project?](https://github.com/kgneil/SeniorProject/wiki/Senior-Project-Home#what-design-principles-underlie-your-senior-project)
 
 ### What Is Your Senior Project?
-
+For my senior project I decided to create a Web Application of Love Letter with use of an AI. My Web App allows a user to go and play a one on one game of Love Letter against the computer or a programmed AI. 
 
 
 ### Who Is Your Senior Project For?
-
+This Web App is for any person that is looking to kill some time and enjoys playing card games. It is not a hard game to grasp however there are a few rules.
 
 ### How Does Your Senior Project Work?
 
