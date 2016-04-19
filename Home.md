@@ -1,11 +1,10 @@
-1. What Is The Love Letter AI Web-App?
-2. Who Is The Love Letter AI Web-App For?
-3. What Problem Does The Love Letter AI Web-App Solve?
-4. What Design Principles Underlie Hystrix?
-5. How Does The Love Letter AI Web-App Accomplish Its Goals?
+1. What Is Your Senior Project?
+2. Who Is Your Senior Project For?
+3. How Does Your Senior Project Work?
+4. What Design Principles Underlie The Senior Project?
 
-### What Is The Love Letter AI Web-App?
-
+### What Is Your Senior Project?
 
 
-### Who Is The Love Letter AI Web-App For?
+
+### Who Is Your Senior Project For?
